@@ -49,6 +49,7 @@ export const fleetStatusTitles: Record<FleetStatus, string> =
 export const fleetRoles = [
   { id: "manager", title: "Manager" },
   { id: "driver", title: "Driver" },
+  { id: "other", title: "Other" },
 ] as const;
 
 export type FleetRole = (typeof fleetRoles)[number]["id"];

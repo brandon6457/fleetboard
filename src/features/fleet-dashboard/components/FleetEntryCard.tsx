@@ -69,9 +69,15 @@ export function FleetEntryCard({
 }: FleetEntryCardProps) {
   const isSwConEntry = entry.section === "SW_CON";
   const isManager = (entry.role ?? "driver") === "manager";
+  const isOther = entry.role === "other";
   const sizing = sizeStyles[size];
   const textStyles =
-    isManager
+    isOther
+      ? {
+          unitNumber: "text-[#E87500]",
+          personName: "text-[#E87500]",
+        }
+      : isManager
       ? {
           unitNumber: "text-red-600",
           personName: "text-red-600",

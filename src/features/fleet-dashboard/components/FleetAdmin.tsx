@@ -377,7 +377,7 @@ export function FleetAdmin() {
             </label>
 
             <label className={labelClasses}>
-              Manager or Driver
+              Role
               <select
                 className={selectClasses}
                 onChange={(event) =>

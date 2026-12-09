@@ -17,6 +17,7 @@ export const fleetStatusValidator = v.union(
 export const fleetRoleValidator = v.union(
   v.literal("manager"),
   v.literal("driver"),
+  v.literal("other"),
 );
 
 export default defineSchema({

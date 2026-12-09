@@ -60,6 +60,7 @@ const statusSortOrder: Record<Doc<"fleetEntries">["status"], number> = {
 const roleSortOrder = {
   manager: 0,
   driver: 1,
+  other: 1,
 } as const;
 
 const emptyEntriesBySection = (): FleetEntriesBySection =>
